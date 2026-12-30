@@ -18,6 +18,7 @@ on:
   workflow_dispatch: {}
 
 env:
+  DEVELOPER_DIR: /Applications/Xcode_26.4.1.app/Contents/Developer
   HUSK: ${{ github.workspace }}/Husk
   # The Makefile takes its slirp headers from IOS_DEPS, not HUSK:
   #   IOS_DEPS ?= $(HOME)/Documents/Coding/Husk/build/ios-arm64/sysroot
